@@ -33,7 +33,7 @@ with st.form("search_form"):
 
     with col2:
         min_budget = st.number_input(
-            "Minimum project budget ($)",
+            "Preferred project budget ($)",
             min_value=0,
             value=2500,
             step=500
